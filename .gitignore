@@ -1,0 +1,14 @@
+# Ignore a specific data file
+data/Loan.csv
+
+# Ignore saved models and scalers
+*.joblib
+*.pkl
+
+# Ignore temporary and cache files from Jupyter Notebooks
+.ipynb_checkpoints/
+__pycache__/
+
+# Ignore a specific file
+.DS_Store
+
